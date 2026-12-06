@@ -43,7 +43,7 @@ medir o erro dos **métodos simplificados** (Broms, Miche, nh + Matlock & Reese,
 | `resultados/` | resumos e tabelas (cópia de `saida/`) |
 | `figuras/` | figuras do artigo |
 | `testes/` | verificações contra soluções fechadas |
-| `referencias/, docs/` | referências ABNT; manual técnico anterior e regras COBRAMSEG |
+| `referencias/, docs/` | referências ABNT; manual técnico anterior |
 
 ## Relação com outros repositórios
 
@@ -52,11 +52,9 @@ medir o erro dos **métodos simplificados** (Broms, Miche, nh + Matlock & Reese,
 
 ---
 
-# Rascunho do artigo — formato COBRAMSEG 2026
+# Rascunho do artigo
 
-> Regras em [`docs/COBRAMSEG2026.md`](docs/COBRAMSEG2026.md): **4 a 8 páginas**, template oficial, sem divulgação comercial, resumo + abstract, referências ABNT. Texto entre **[colchetes]** indica o que falta escrever; o restante já é texto de rascunho a partir dos resultados do repositório.
-
-**Tema do congresso sugerido:** Fundações / inteligência artificial em geotecnia
+> Texto entre **[colchetes]** indica o que falta escrever; o restante já é texto de rascunho a partir dos resultados do repositório.
 
 **Título:** Banco sintético de estacas sob carga horizontal por curvas p-y: surrogate de aprendizado de máquina e o erro dos métodos simplificados
 
@@ -66,7 +64,7 @@ medir o erro dos **métodos simplificados** (Broms, Miche, nh + Matlock & Reese,
 
 ## RESUMO
 
-[RESUMO — um parágrafo com contexto, objetivo, método, principais números e conclusão; mesmo conteúdo do abstract; conferir o limite de palavras no template (sugestão: até 200 palavras)]
+[RESUMO — um parágrafo com contexto, objetivo, método, principais números e conclusão; mesmo conteúdo do abstract; sugestão: até 200 palavras]
 
 [Rascunho] Foram gerados 5000 casos de estacas sob carga horizontal pelo método das curvas p-y (Matlock, API e Welch
 & Reese), variando geometria, rigidez, solo em até três camadas, carga e condição de topo. O solver foi verificado
@@ -129,7 +127,7 @@ o coeficiente mudou essa razão de 0,4 a 6. [completar]
 
 [REFERÊNCIAS — ABNT NBR 6023, ordem alfabética; só o que for citado no texto. Lista de trabalho em [`referencias/REFERENCIAS.md`](referencias/REFERENCIAS.md)]
 
-## Orçamento de páginas (meta: 8 páginas no template)
+## Orçamento de páginas (estimativa)
 
 | parte | páginas | figuras/tabelas |
 |---|---|---|
