@@ -1,0 +1,9 @@
+saida/
+saida_*/
+__pycache__/
+*.pyc
+.venv/
+saida_t/
+.pytest_cache/
+senha*.txt
+*.log

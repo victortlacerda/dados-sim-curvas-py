@@ -1,0 +1,11 @@
+== geração 2026-12-04 10:30:02 ==
+casos: 5000 | semente: 2026 | núcleos: 8
+tempo: 256.5 s | 19.5 casos/s
+convergiram: 5000 (100.0%)
+topo: livre: 2755, engastado: 2245
+solo superficial: areia: 2002, argila_mole: 1766, argila_rija: 1232
+classe p-y (L × Lc): longa: 3524, curta: 1476
+modo de Broms: longa: 3621, curta: 812, intermediaria: 567
+y no topo (mm): mediana 7.3, p95 76.3 | Mmax/Mu > 1 em 7.8% dos casos
+divisão: treino: 4001, teste: 501, validacao: 498
+
